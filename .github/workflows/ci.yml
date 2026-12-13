@@ -1,4 +1,4 @@
-# CI/CD for Bingo Game
+# CI/CD for DabLine
 #
 # On every push to main:  test and validate  ->  package the site  ->  deploy to GitHub Pages
 # On every pull request:  test and validate only (nothing is published)

@@ -1,5 +1,5 @@
 /**
- * Bingo Game: match flow and screen updates.
+ * DabLine: match flow and screen updates.
  *
  * Owns one match at a time: the cards, the deck, the round clock, lives, and the computer
  * opponent. Rules come from engine.js, so this file only turns them into state changes and DOM

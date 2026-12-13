@@ -1,5 +1,5 @@
 /**
- * Bingo Game: storage tests.
+ * DabLine: storage tests.
  *
  * Defaults, saved settings and stats, tampered data, and a storage that throws.
  */
@@ -9,7 +9,7 @@ import assert from "node:assert/strict";
 import { createStore } from "../scripts/storage.js";
 
 function memoryStorage(initial) {
-  const data = new Map(initial ? [["bingo-game:v1", initial]] : []);
+  const data = new Map(initial ? [["dabline:v1", initial]] : []);
   return {
     getItem: (key) => data.get(key) ?? null,
     setItem: (key, value) => data.set(key, value),

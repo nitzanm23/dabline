@@ -1,5 +1,5 @@
 /**
- * Bingo Game: game rules.
+ * DabLine: game rules.
  *
  * Pure functions with no DOM, timers, or audio, so the rules run the same in the browser and in
  * the Node test suite. Cards follow classic 75-ball bingo: each column draws from its own range

@@ -1,5 +1,5 @@
 /**
- * Bingo Game: opening screen.
+ * DabLine: opening screen.
  *
  * Loaded in <head> without `defer`, so `.is-loading` is set on <html> before the first paint and
  * the game never flashes behind the logo. It also adds `.has-js`, which shows the Start button.

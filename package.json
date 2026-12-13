@@ -1,5 +1,5 @@
 {
-  "name": "bingo-game",
+  "name": "dabline",
   "private": true,
   "description": "A static bingo game with a computer opponent and automated regression tests.",
   "license": "MIT",

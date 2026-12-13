@@ -1,5 +1,5 @@
 /**
- * Bingo Game: audio tests.
+ * DabLine: audio tests.
  *
  * Lazy loading, music and effect switches, replaying effects, and a music start the browser
  * blocks.

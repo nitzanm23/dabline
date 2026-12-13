@@ -1,5 +1,5 @@
 """
-Bingo Game: sound effects generator.
+DabLine: sound effects generator.
 
 Builds every sound effect in assets/audio from plain sine, square, and sawtooth waves, so the
 game ships no third-party samples. Run it again after changing a sound:

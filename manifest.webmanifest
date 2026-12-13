@@ -1,6 +1,6 @@
 {
-  "name": "Bingo Game",
-  "short_name": "Bingo",
+  "name": "DabLine",
+  "short_name": "DabLine",
   "description": "Classic 75-ball bingo against a computer opponent.",
   "start_url": "./",
   "scope": "./",

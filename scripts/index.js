@@ -1,5 +1,5 @@
 /**
- * Bingo Game: startup.
+ * DabLine: startup.
  *
  * Connects the buttons and settings on the page to the game module and restores the saved
  * difficulty. Kept separate from game.js so the match logic can be imported by the tests

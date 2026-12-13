@@ -1,5 +1,5 @@
 /**
- * Bingo Game: saved settings and statistics.
+ * DabLine: saved settings and statistics.
  *
  * Difficulty, music and sound choices, and the win/loss record are kept in localStorage between
  * visits. Storage can be blocked (private mode, strict settings), so every read and write is

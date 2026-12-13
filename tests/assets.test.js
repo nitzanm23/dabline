@@ -1,5 +1,5 @@
 /**
- * Bingo Game: asset tests.
+ * DabLine: asset tests.
  *
  * Static checks with no browser: ids and ARIA references, local files, sounds, icons, file names,
  * README links, and module imports.

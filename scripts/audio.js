@@ -1,5 +1,5 @@
 /**
- * Bingo Game: music and sound effects.
+ * DabLine: music and sound effects.
  *
  * The controller owns every Audio element and the player's on/off choices, while the game only
  * reports whether a match is running or paused. Music plays when it is switched on and a match is
