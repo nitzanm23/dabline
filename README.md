@@ -27,7 +27,7 @@
 </div>
 
 <p align="center">
-  <img src="./docs/demo.gif" alt="DabLine demo on desktop: opening screen, choosing a difficulty, a match against the computer (sped up), and the winning result" width="720" />
+  <img src="./docs/demo.gif" alt="DabLine demo on desktop: opening screen, choosing a difficulty, a match against the computer (sped up), and the winning result" width="640" />
 </p>
 
 ---
