@@ -12,7 +12,10 @@ test("startup wires every control, restores the difficulty, and sets the year", 
   const env = installFakeDom(t);
   globalThis.localStorage = env.storage;
   t.after(() => delete globalThis.localStorage);
-  env.storage.setItem("dabline:v1", JSON.stringify({ difficulty: "hard" }));
+  env.storage.setItem(
+    "dabline:game:v1",
+    JSON.stringify({ difficulty: "hard" }),
+  );
 
   await freshImport("scripts/index.js");
 
@@ -48,7 +51,7 @@ test("startup wires every control, restores the difficulty, and sets the year", 
 
   env.radios[0].dispatch("change");
   assert.equal(
-    JSON.parse(env.storage.getItem("dabline:v1")).difficulty,
+    JSON.parse(env.storage.getItem("dabline:game:v1")).difficulty,
     "easy",
   );
 });

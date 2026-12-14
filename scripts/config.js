@@ -10,7 +10,7 @@ export const CONFIG = Object.freeze({
   MAX_LIVES: 3,
   TICK_MS: 100,
   RECENT_CALLS: 5, // calls read out in the screen reader summary
-  STORAGE_KEY: "dabline:v1", // name:version; bump v1 if the saved shape changes
+  STORAGE_KEY: "dabline:game:v1", // name:key:version; bump v1 if the saved shape changes
   DEFAULT_DIFFICULTY: "normal",
 });
 

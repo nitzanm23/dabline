@@ -38,7 +38,7 @@ function deck(first) {
 async function setup(context, { difficulty } = {}) {
   const env = installFakeDom(context);
   if (difficulty)
-    env.storage.setItem("dabline:v1", JSON.stringify({ difficulty }));
+    env.storage.setItem("dabline:game:v1", JSON.stringify({ difficulty }));
   const game = await freshImport("scripts/game.js");
   game.init({ storage: env.storage });
 
@@ -60,7 +60,7 @@ async function setup(context, { difficulty } = {}) {
       deck: deck([]),
       ...options,
     });
-  const saved = () => JSON.parse(env.storage.getItem("dabline:v1"));
+  const saved = () => JSON.parse(env.storage.getItem("dabline:game:v1"));
   return { ...env, game, square, click, start, saved };
 }
 
