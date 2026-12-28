@@ -817,7 +817,7 @@ button.bingo-card__square {
   text-align: center;
 }
 
-/* The logo above the credit lines, a little quieter than the header's */
+/* The logo above the credit lines, a little quieter than the header's. */
 .footer__logo {
   display: block;
   width: auto;

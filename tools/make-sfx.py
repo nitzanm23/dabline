@@ -1,5 +1,4 @@
-"""
-DabLine: sound effects generator.
+"""DabLine: sound effects generator.
 
 Builds every sound effect in assets/audio from plain sine, square, and sawtooth waves, so the
 game ships no third-party samples. Run it again after changing a sound:
@@ -45,22 +44,22 @@ def save(name, x, loudness=0.24):
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((x * 32767).astype(np.int16).tobytes())
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-codec:a", "libmp3lame", "-b:a", "96k", os.path.join(OUT, f"{name}.mp3")], check=True)
 
-# Ball drawn: a quick "pop" followed by a bright two-tone chime
+# Ball drawn: a quick "pop" followed by a bright two-tone chime.
 pop = np.random.default_rng(1).normal(0, 1, int(SR * 0.03)) * np.exp(-t(0.03) * 120)
 save("number-drawn", place(0.55, [(0, lowpass(pop, 2500) * 0.6), (0.02, bell(note(84), 0.5, 7)), (0.09, bell(note(91), 0.45, 8) * 0.7)]))
-# Correct mark: two rising marimba notes
+# Correct mark: two rising marimba notes.
 save("hit", place(0.45, [(0, marimba(note(79), 0.4)), (0.08, marimba(note(84), 0.37))]))
-# Wrong mark (costs a life): short, soft low buzzer with a falling pitch
+# Wrong mark (costs a life): short, soft low buzzer with a falling pitch.
 tt = t(0.42); f = 150 - 40 * tt
 buzz = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * np.exp(-3.5 * tt)
 save("miss", lowpass(buzz, 900), loudness=0.3)
-# Already marked: two gentle low blips ("uh-uh")
+# Already marked: two gentle low blips ("uh-uh").
 save("error", place(0.36, [(0, marimba(note(62), 0.15)), (0.16, marimba(note(60), 0.2))]), loudness=0.22)
-# Bingo: rising arpeggio into a held major chord
+# Bingo: rising arpeggio into a held major chord.
 arp = [(i * 0.09, bell(note(n), 0.6, 5)) for i, n in enumerate([72, 76, 79, 84])]
 chord = sum(bell(note(n), 1.2, 2.5) for n in [72, 76, 79, 84, 88]) * 0.5
 save("bingo", place(1.7, arp + [(0.4, chord)]), loudness=0.3)
-# Game lost: four falling "wah" notes, the last one wobbling
+# Game lost: four falling "wah" notes, the last one wobbling.
 def wah(n, d, vib=0.0):
     tt = t(d); fr = note(n) * (1 + vib * np.sin(2 * np.pi * 6 * tt))
     ph = 2 * np.pi * np.cumsum(fr) / SR; saw = 2 * ((ph / (2 * np.pi)) % 1) - 1

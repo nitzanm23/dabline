@@ -19,7 +19,7 @@
   --color-called: #245d43;
   --color-life: #c1121f;
 
-  /* Ball colors by column, as on a real bingo caller's board */
+  /* Ball colors by column, as on a real bingo caller's board. */
   --ball-b: #1d5fc4;
   --ball-i: #c8283a;
   --ball-n: #f4f4f4;
