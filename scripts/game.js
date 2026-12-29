@@ -239,7 +239,7 @@ function renderClock() {
 }
 
 // --- Keyboard navigation on the player's card ---
-/** Arrow keys, Home and End move between squares. The free centre square is skipped. */
+/** Arrow keys, Home, and End move between squares. The free centre square is skipped. */
 function moveFocus(event, index) {
   const steps = {
     ArrowUp: -SIZE,
