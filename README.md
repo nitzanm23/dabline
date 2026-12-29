@@ -58,7 +58,7 @@ It has no framework and no build step. The rules live in a pure JavaScript modul
 - **Real bingo cards:** Column ranges, a free centre square, and calls announced with their letter, shown on a colored ball like a real caller's.
 - **Caller's board:** All 75 balls in B-I-N-G-O rows, lighting up as they are called.
 - **Three difficulty levels:** The round length changes, so you control how much time you get to find each number.
-- **Saved progress:** Your difficulty, music and sound choices, and win/loss/draw record are kept between visits.
+- **Saved progress:** Your difficulty, music, and sound choices, and win/loss/draw record are kept between visits.
 - **Keyboard play:** Arrow keys move around the card (skipping the free square), and Enter or Space marks a number.
 - **Pause and fair play:** Pause freezes the clock and both cards. Switching tabs pauses the match automatically.
 - **Animated results:** Five B-I-N-G-O balls bounce for a win, fall for a loss, and sway for a draw, drawn in CSS instead of GIFs.
@@ -163,7 +163,7 @@ dabline/
 │   └── make-sfx.py       # generates the sound effects
 ├── vendor/               # self-hosted font and license files
 ├── docs/                 # README screenshots, demo GIF, signatures
-└── .github/              # CI workflow, Dependabot, html-validate and Lighthouse settings
+└── .github/              # CI workflow, Dependabot, html-validate, and Lighthouse settings
 ```
 
 ---
